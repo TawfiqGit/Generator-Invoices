@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=GeneratorInvoices
+PRODUCT_BUNDLE_IDENTIFIER=com.tawfiqdev.generator_invoices.GeneratorInvoices$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
